@@ -1,0 +1,17 @@
+{
+  "name": "it-jobs-bot",
+  "version": "1.0.0",
+  "description": "IT Freelance Jobs Telegram Bot - Google Sheets, Backend, Bot ishlari",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.67.0"
+  },
+  "keywords": ["telegram", "bot", "freelance", "jobs", "IT"],
+  "author": "",
+  "license": "MIT"
+}
